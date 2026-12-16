@@ -187,11 +187,12 @@ The daemon reacts to the change in states for both tlp's values and the `.conf` 
 
 This list will grow overtime as I confirm support myself, feel free to let me know if it works on your system
 
-| Brand | CPU | Laptop |
-| :--- | :--- | --- |
-| HP | i7-11850H | ZBook Studio G8 |
-| HP | i7-1195G7 | Pavilion Laptop 15-eg10xxxx |
-| Lenovo | i7-9850H | ThinkPad P53 |
+| Brand | CPU | Laptop | Status |
+| :--- | :--- | --- | --- |
+| HP | i7-11850H | ZBook Studio G8 | yay |
+| HP | i7-1195G7 | Pavilion Laptop 15-eg10xxxx | yay |
+| Lenovo | i7-9850H | ThinkPad P53 | yay |
+| Lenovo | Ultra 7 258V | Yoga Slim 7 15ILL9 | _yay pending_ |
 
 
 ### To do
