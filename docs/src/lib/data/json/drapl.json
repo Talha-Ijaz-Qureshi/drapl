@@ -13,7 +13,7 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "Currently this program is only supported with TLP https://github.com/linrunner/TLP. It relies on its <b>Performance</b>, <b>Balanced</b> and <b>Power Saver</b> profiles, and  whether the system is on AC or battery. This effectively allows you to set limits for 6 independent power states. Intel RAPL (Running Average Power Limit) is a real-time energy consumption monitoring and enforcing power limits on the CPU. This program uses <b>intel-rapl-mmio</b> interface to directly update the PL1 and PL2 when it detects a change in power profile or power supply state."
+                  "value": "Currently this program is only supported with <a href=\"https://github.com/linrunner/TLP\">TLP</a>. It relies on its <b>Performance</b>, <b>Balanced</b> and <b>Power Saver</b> profiles, and  whether the system is on AC or battery. This effectively allows you to set limits for 6 independent power states. Intel RAPL (Running Average Power Limit) is a real-time energy consumption monitoring and enforcing power limits on the CPU. This program uses <b>intel-rapl-mmio</b> interface to directly update the PL1 and PL2 when it detects a change in power profile or power supply state."
                 },
                 {
                   "type": "text",
@@ -69,7 +69,7 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "- Intel platform<br>- TLP https://github.com/linrunner/TLP as your power management tool<br>- inotify-tools<br>- systemd"
+                  "value": "- Intel platform<br>- <a href=\"https://github.com/linrunner/TLP\">TLP</a> as your power management tool<br>- inotify-tools<br>- systemd"
                 },
                 {
                   "type": "text",
@@ -115,7 +115,7 @@
                 },
                 {
                   "type": "text",
-                  "value": "The script will automatically generate the <b>drapl.conf</b> file with your system's default power limits, and start the daemon."
+                  "value": "The script will automatically generate the <b>/etc/drapl.conf</b> file with your system's default power limits, and start the daemon."
                 }
               ]
             }
@@ -215,7 +215,7 @@
                 },
                 {
                   "type": "text",
-                  "value": "TLP power profiles: <b>Performance=0</b>, <b>Balanced=1</b>, <b>Power Saver=2</b>.<br>TLP power supply: <b>AC=0</b>, <b>Battery=1</b>"
+                  "value": "TLP power profiles: <b>Performance=0</b>, <b>Balanced=1</b>, <b>Power Saver=2</b>.<br>TLP power supply: <b>AC=0</b>, <b>Battery=1</b>,"
                 },
                 {
                   "type": "text",
@@ -244,7 +244,7 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "- No option to control Tau (Time Window) for PL2 Turbo Boost yet.<br>- No perodic update to RAPL registers, only event-driven on state change.<br>- Only supports TLP<br>- Only supports systemd system service<br>- Only for Intel platforms<br>- I have not tested many Intel processors yet.<br>- Scope of the project is limited to laptops/battery powered systems."
+                  "value": "- No option to control Tau (Time Window) for PL2 Turbo Boost yet.<br>- No perodic update to RAPL registers, only event-driven on state change.<br>- Default PL values detected vary whether the device is on charge or battery.<br>- Only supports TLP<br>- Only supports systemd system service<br>- Only for Intel platforms<br>- I have not tested many Intel processors yet.<br>- Scope of the project is limited to laptops/battery powered systems."
                 }
               ]
             },
@@ -256,9 +256,8 @@
                   "value": "This list will grow overtime as I confirm support myself, feel free to let me know if it works on your system"
                 },
                 {
-                  "type": "code",
-                  "value": "i7-11850H - HP ZBook Studio G8",
-                  "codeBlock": "multi"
+                  "type": "text",
+                  "value": "HP ZBook Studio G8 i7-11850H<br>HP Pavilion Laptop 15-eg10xxxx i7-1195G7<br>Lenovo ThinkPad P53 i7-9850H<br>Lenovo Yoga Slim 7 15ILL9 Ultra 7 258V <i>pending</i>"
                 }
               ]
             },
@@ -272,6 +271,42 @@
                 {
                   "type": "text",
                   "value": "The next primary goal is to make drapl support other commonly used power management tools like ppd and system76-power."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contribute",
+          "title": "Feel free to contribute",
+          "intro": "",
+          "subtopics": [
+            {
+              "title": "Contribute",
+              "blocks": [
+                {
+                  "type": "text",
+                  "value": "Your contributions are very welcomed, whether its opening an issue or a PR. Feel free to do so!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "license",
+          "title": "License",
+          "intro": "",
+          "subtopics": [
+            {
+              "title": "License",
+              "blocks": [
+                {
+                  "type": "text",
+                  "value": "This project is licensed under the MIT License - see <a href=\"LICENSE\">LICENSE</a> for details."
+                },
+                {
+                  "type": "text",
+                  "value": "2026 - Dynamic RAPL (drapl) by Talha \"tal\" Ijaz"
                 }
               ]
             }
