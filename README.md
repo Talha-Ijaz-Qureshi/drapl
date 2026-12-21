@@ -192,7 +192,7 @@ This list will grow overtime as I confirm support myself, feel free to let me kn
 | HP | i7-11850H | ZBook Studio G8 | yay |
 | HP | i7-1195G7 | Pavilion Laptop 15-eg10xxxx | yay |
 | Lenovo | i7-9850H | ThinkPad P53 | yay |
-| Lenovo | Ultra 7 258V | Yoga Slim 7 15ILL9 | _yay pending_ |
+| Lenovo | Ultra 7 258V | Yoga Slim 7 15ILL9 | _yay_ |
 
 
 ### To do
