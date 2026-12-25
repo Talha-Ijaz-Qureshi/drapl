@@ -63,8 +63,8 @@ sudo zypper install inotify-tools
 ### Quick Install
 
 ```bash
-git clone https://github.com/Talha-Ijaz-Qureshi/dynamic-rapl
-cd dynamic-rapl
+git clone https://github.com/Talha-Ijaz-Qureshi/drapl
+cd ~/drapl
 sudo ./install.sh
 ```
 
