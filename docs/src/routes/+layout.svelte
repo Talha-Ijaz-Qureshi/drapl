@@ -15,7 +15,7 @@
   $: topicTitle = $currentSource[0].topic;
   const description = "drapl is a lightweight Linux daemon that dynamically applies PL1/PL2 power limits on Intel CPUs based on your TLP power profile and AC/battery state. Six independent power states, auto-reload on config change, systemd-integrated.";
   const keywords = "RAPL, Intel RAPL, PL1, PL2, power limit, TLP, Linux power management, systemd daemon, laptop battery life, CPU power capping, intel-rapl-mmio, Turbo Boost, Linux";
-  const url = "https://talha-ijaz-qureshi.github.io/dynamic-rapl";
+  const url = "https://talha-ijaz-qureshi.github.io/drapl";
   import { menuOpen } from "$lib/stores/menu";
   import {
 	blur,
