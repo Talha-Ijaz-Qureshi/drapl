@@ -13,7 +13,7 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "Currently this program is only supported with <a href=\"https://github.com/linrunner/TLP\">TLP</a>. It relies on its <b>Performance</b>, <b>Balanced</b> and <b>Power Saver</b> profiles, and  whether the system is on AC or battery. This effectively allows you to set limits for 6 independent power states. Intel RAPL (Running Average Power Limit) is a real-time energy consumption monitoring and enforcing power limits on the CPU. This program uses <b>intel-rapl-mmio</b> interface to directly update the PL1 and PL2 when it detects a change in power profile or power supply state."
+                  "value": "Currently this program is only supported with TLP: https://linrunner.de/tlp/index.html. It relies on its <b>Performance</b>, <b>Balanced</b> and <b>Power Saver</b> profiles, and  whether the system is on AC or battery. This effectively allows you to set limits for 6 independent power states. Intel RAPL (Running Average Power Limit) is a real-time energy consumption monitoring and enforcing power limits on the CPU. This program uses <b>intel-rapl-mmio</b> interface to directly update the PL1 and PL2 when it detects a change in power profile or power supply state."
                 },
                 {
                   "type": "text",
@@ -257,7 +257,7 @@
                 },
                 {
                   "type": "text",
-                  "value": "HP ZBook Studio G8 i7-11850H<br>HP Pavilion Laptop 15-eg10xxxx i7-1195G7<br>Lenovo ThinkPad P53 i7-9850H<br>Lenovo Yoga Slim 7 15ILL9 Ultra 7 258V <i>pending</i>"
+                  "value": "HP ZBook Studio G8 i7-11850H<br>HP Pavilion Laptop 15-eg10xxxx i7-1195G7<br>Lenovo ThinkPad P53 i7-9850H<br>Lenovo Yoga Slim 7 15ILL9 Ultra 7 258V (Although not recommended)"
                 }
               ]
             },
