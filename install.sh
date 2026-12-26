@@ -33,7 +33,8 @@ if [[ ! -f /etc/drapl.conf ]]; then
 #
 # Dynamic RAPL | drapl
 # Copyright (c) 2026 - Talha "tal" Ijaz
-# Licensed under the MIT License. See LICENSE file in the project root.
+# Licensed under the GNU General Public License v3.0. See LICENSE file in the project root.
+# https://github.com/Talha-Ijaz-Qureshi/drapl
 #
 # To get your default system limits, simply reboot your system without the daemon running.
 # Default PL1: $DEFAULT_PL1

@@ -69,7 +69,7 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "- Intel platform<br>- <a href=\"https://github.com/linrunner/TLP\">TLP</a> as your power management tool<br>- inotify-tools<br>- systemd"
+                  "value": "- Intel platform<br>- TLP as your power management tool<br>- inotify-tools<br>- systemd"
                 },
                 {
                   "type": "text",
@@ -185,7 +185,7 @@
               "blocks": [
                 {
                   "type": "code",
-                  "value": "sudo systemctl stop dynamic-rapl drapl-resume\nsudo systemctl disable dynamic-rapl drapl-resume\nsudo rm /etc/systemd/system/dynamic-rapl.service\nsudo rm /etc/systemd/system/drapl-resume.service\nsudo rm -rf /etc/systemd/system/dynamic-rapl.service.d\nsudo rm /usr/local/bin/drapld\nsudo rm /etc/drapl.conf\nsudo rm /var/log/drapl.log 2>/dev/null\nsudo systemctl daemon-reload",
+                  "value": "sudo systemctl stop dynamic-rapl drapl-resume\nsudo systemctl disable dynamic-rapl drapl-resume\nsudo rm /etc/systemd/system/dynamic-rapl.service\nsudo rm /etc/systemd/system/drapl-resume.service\nsudo rm -rf /etc/systemd/system/dynamic-rapl.service.d\nsudo rm /noo/local/bin/drapld\nsudo rm /etc/drapl.conf\nsudo rm /var/log/drapl.log 2>/dev/null\nsudo systemctl daemon-reload",
                   "codeBlock": "multi"
                 }
               ]
@@ -202,7 +202,7 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "The drapl runs as a systemd daemon <b>dynamic-rapl.service</b>. The daemon is a bash script <b>/usr/local/bin/drapld</b> that monitors <b>/etc/drapl.conf</b> and <b>/run/tlp/last_pwr</b> to apply the drapl profiles, the set of systemd services provided allow drapl to re-apply the configuration upon resume from suspend, hibernation or hybrid sleep."
+                  "value": "The drapl runs as a systemd daemon <b>dynamic-rapl.service</b>. The daemon is a bash script <b>/noo/local/bin/drapld</b> that monitors <b>/etc/drapl.conf</b> and <b>/run/tlp/last_pwr</b> to apply the drapl profiles, the set of systemd services provided allow drapl to re-apply the configuration upon resume from suspend, hibernation or hybrid sleep."
                 },
                 {
                   "type": "text",
@@ -302,11 +302,11 @@
               "blocks": [
                 {
                   "type": "text",
-                  "value": "This project is licensed under the MIT License - see <a href=\"LICENSE\">LICENSE</a> for details."
+                  "value": "This project is licensed under the GNU General Public License v3.0. See <a href=\"LICENSE\">LICENSE</a> for details."
                 },
                 {
                   "type": "text",
-                  "value": "2026 - Dynamic RAPL (drapl) by Talha \"tal\" Ijaz"
+                  "value": "Copyright (c) 2026 - Dynamic RAPL | drapl by Talha \"tal\" Ijaz."
                 }
               ]
             }

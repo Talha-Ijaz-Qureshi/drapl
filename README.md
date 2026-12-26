@@ -207,6 +207,6 @@ Your contributions are very welcomed, whether its opening an issue or a PR. Feel
 
 ## License
 
-This project is licensed under the MIT License - see [LICENSE](LICENSE) for details.
+Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
 
-2026 - Dynamic RAPL (drapl) by Talha "tal" Ijaz
+Copyright (c) 2026 - Dynamic RAPL | drapl by Talha "tal" Ijaz.

@@ -180,11 +180,11 @@ Your contributions are very welcomed, whether its opening an issue or a PR. Feel
         </div>
 
         <div class="lic two">
-          <h3>MIT License</h3>
+          <h3>GNU General Public License v3.0</h3>
           <p>
-This project is licensed under the MIT License
+This project is licensed under the GNU General Public License v3.0
 <a
-            href="https://mit-license.org/"
+            href="https://www.gnu.org/licenses/gpl-3.0.html"
             target="_blank"
             >Full license terms</a>
           </p>
